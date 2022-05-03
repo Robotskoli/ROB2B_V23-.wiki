@@ -6,8 +6,9 @@ Skoðið þetta áður í Umhverfi okkar V5:
 1. File-Open Turtorials-**Configuring A Vision Sensor**
 1. File-Open Turtorials-**Tuning the vision sensor**
 
-Verkefni 3a
-1. **20 stig**, Búið til verkefni sem byggir á þessu: ***File-Open examples- Detecting Objects(Vision)*** í Vex pro.
+**Verkefni 3a 20 stig**
+
+Búið til verkefni sem byggir á þessu: ***File-Open examples- Detecting Objects(Vision)*** í Vex pro.
 
 Vægi þátta:
 1. Kóði 10 stig
@@ -16,11 +17,12 @@ Vægi þátta:
 Sækið Grænan, bláan og rauðan tening úr keppnis kitti sem kennari lætur ykkur fá. 
 vélmennið á að prenta á skjá á íslensku það sem það skynjar t.d "**Þetta er blár hlutur**" 
 
-Verkefni 3b 20 stig
+**Verkefni 3b 20 stig**
+
 Búið til project sem birtir videofeed frá vélmenni í símann ykkar :-) . Skoðið [þetta](https://kb.vex.com/hc/en-us/articles/360055918272--Connecting-the-V5-Vision-Sensor-to-a-Mobile-Device) 
 Sýnið kennara þegar þið eruð búin.
 
-Verkefni 3c 30 stig
+**Verkefni 3c 30 stig**
 
 Vægi þátta:
 1. Kóði 20 stig
@@ -28,7 +30,7 @@ Vægi þátta:
 
 Búið til nýtt project sem lætur vélmennið elta aðeins bláan,rauðan,gulan eða grænan tening en stoppar þegar vélmennið er innan 20 cm frá tening, hint ath skoðið hvað W(with) og H(Hight) er í config vision þegar teningur er 20 cm frá.
 
-Verkefni 3d 30 stig
+**Verkefni 3d 30 stig**
 
 Vægi þátta:
 1. Kóði 20 stig
