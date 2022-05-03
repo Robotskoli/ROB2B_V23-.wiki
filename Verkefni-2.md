@@ -26,6 +26,11 @@ Látið vélmennið keyra 1m áfram í lokin verður vélmennið að vera +- 5cm
 
 **Verkefni 2c 65 stig**
 
+Vægi þátta:
+1. Kóði 35 stig
+1. Virkni (myndband) 20 stig
+1. Flæðirit 10 stig
+
 Leggið braut með golfefni sem þið fáið og látið vélmennið keyra eftir henni á golfi, hafa minnst 3 90° beygjur og lengd brautar minnst 4m breidd brautar er 10% meira en breidd vélmennis. Hafið allar lengdir á hverjum legg í teikningu forritð í samræmi við það þ.e vélmennið leysir þraut miðað við teikningu ykkar. Látið vélmenni lyfta armi upp 60° og opna og loka kló þegar komið er á brautar enda. Hafið sömu stillingar og í lið 3. 
 
 Bjargir: 
