@@ -12,5 +12,6 @@ einkunn:
 - stigagjöf keppni: 40 stig
 - Stigagjöf hönnun og frágangur: 20 stig
 - Stiggjöf forritun: 40 stig
+Kóða skilað í repo og mynd af vélmenni og myndband af einni keppni
 
 breyting er gerð í samráði við nemendur :-)
