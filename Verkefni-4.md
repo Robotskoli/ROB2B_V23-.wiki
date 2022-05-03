@@ -17,5 +17,6 @@ Vægi þátta:
 1. Virkni (myndband) 20 stig
 1. flæðirit 10 stig
 
-Látið vélmennið fara eftir línu og stoppa 20 cm frá tening . Veljið 3 wire tólið til að velja þessa sensora: LineTracktor og RangeFinder. 
+Látið vélmennið fara eftir línu og stoppa 20 cm frá tening . Veljið 3 wire tólið til að velja þessa sensora: LineTracktor og RangeFinder.
+Hafið 3 lineSensora left,center og right 
 1. Látið vélmennið keyra þar til fyrirstaða er 20 cm frá og beygja þá 90° til hægri eða vinstri (random),látið vélmenni bíða eftir ljósi þ.e stoppa ef lítið ljós. Notið 3 wire Light og RangeFinder. 
