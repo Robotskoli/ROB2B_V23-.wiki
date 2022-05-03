@@ -20,7 +20,9 @@ Vægi þátta:
 
 Búið til project og stillið vélmennið miðað við drivetrain 4 mótora. Hafið port 1 og 2 fyrir vinstrihlið, 3 og 4 hægrihlið. 
 Bætið við mótor fyrir arm veljið port 5 og claw veljið port 6 
-Látið vélmennið keyra 1m áfram í lokin verður vélmennið að vera +- 5cm frá 1m sýnið þetta á myndbandi ef það tekst ekki þá fáið þið 0 stig fyrir virkni
+Látið vélmennið keyra 1m áfram í lokin verður vélmennið að vera +- 5cm frá 1m 
+
+sýnið þetta á myndbandi ef það tekst ekki þá fáið þið 0 stig fyrir virkni
 
 **Verkefni 2c 65 stig**
 
