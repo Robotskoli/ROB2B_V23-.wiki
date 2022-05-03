@@ -22,9 +22,9 @@ Búið til project og stillið vélmennið miðað við drivetrain 4 mótora. Ha
 Bætið við mótor fyrir arm veljið port 5 og claw veljið port 6 
 Látið vélmennið keyra 1m áfram í lokin verður vélmennið að vera +- 5cm frá 1m 
 
-sýnið þetta á myndbandi ef það tekst ekki þá fáið þið 0 stig fyrir virkni
+*sýnið þetta á myndbandi ef það tekst ekki þá fáið þið 0 stig fyrir virkni*
 
 **Verkefni 2c 65 stig**
 
 Leggið braut með golfefni sem þið fáið og látið vélmennið keyra eftir henni á golfi, hafa minnst 3 90° beygjur og lengd brautar minnst 4m breidd brautar er 10% meira en breidd vélmennis. Hafið allar lengdir á hverjum legg í teikningu forritð í samræmi við það þ.e vélmennið leysir þraut miðað við teikningu ykkar. Látið vélmenni lyfta armi upp 60° og opna og loka kló þegar komið er á brautar enda. Hafið sömu stillingar og í lið 3. 
-Bjargir: Í Vex pro skoðið File Open examples moving forward og File Open examples turning left 90° og right 90°
+Bjargir: Í Vex pro skoðið **File Open examples moving forward** og **File Open examples turning left 90° og right 90°**
