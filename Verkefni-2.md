@@ -4,6 +4,7 @@ Markmið þessa verkefnis er að kynna ykkur og æfa í stillingum á hugbúnað
 
 Að búa til nýtt verkefni
 Stillingar, gaumgefa því að drivetrain ræðst af hve breitt, langt vélmenni er og þvermál hjóla, allir param ráðast af þessu, kynnið ykkur þetta þá á ég við allt sem hér er Config og í ***File-Open Turtorials*** til þess að klára verkefni 2.
+Draivetrain hefur ákveðnakosti þ.e vélmennið kann að keyra beint og beygja í hvaða gráðu sem er en á móti getið þið ekki stjórnað einstaka mótor sérstaklega því er gott að skilgreina líka hvern mótor fyrir sig ásamt drivetrain :-) 
 
 **Verkefni 2a 15 stig**
 * Getting Started
@@ -31,7 +32,8 @@ Vægi þátta:
 1. Virkni (myndband) 20 stig
 1. Flæðirit 10 stig
 
-Leggið braut með golfefni sem þið fáið og látið vélmennið keyra eftir henni á golfi, hafa minnst 3 90° beygjur og lengd brautar minnst 4m breidd brautar er 10% meira en breidd vélmennis. Hafið allar lengdir á hverjum legg í teikningu forritð í samræmi við það þ.e vélmennið leysir þraut miðað við teikningu ykkar. Látið vélmenni lyfta armi upp 60° og opna og loka kló þegar komið er á brautar enda. Hafið sömu stillingar og í lið 3. 
+Leggið braut með golfefni sem þið fáið og látið vélmennið keyra eftir henni á golfi, hafa minnst 3 90° beygjur og lengd brautar minnst 4m breidd brautar er meira en breidd vélmennis. Hafið allar lengdir á hverjum legg í teikningu forritð í samræmi við það þ.e vélmennið leysir þraut miðað við teikningu ykkar. Látið vélmenni lyfta armi upp 60° og opna og loka kló þegar komið er á brautar enda. Hafið sömu stillingar og í lið 3. 
+Dregin eru 10 stig frá ef vélmenni fer útaf braut.
 
 Bjargir: 
 Í Vex pro skoðið 
