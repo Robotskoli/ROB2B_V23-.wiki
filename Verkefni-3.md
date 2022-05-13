@@ -1,11 +1,13 @@
 **Verkefni 3 20%**
 
+---
 Vision sensor er eins og nafnið bendir til skynjar hluti þ.e hæð og breidd þeirra og fjarlægð þeirra er hægt að skynja einnig ef config skrá er rétt notuð. Vision sensor skynjar einnig mismunandi liti sem við nýtum okkur í verkefnum. Visionsensor getur einnig talið fjölda hluta sem hann skynjar hverju sinni.
 Kynnið ykkur vision sensor [Sjá hér:](https://kb.vex.com/hc/en-us/articles/360035951911-Using-the-Vision-Utility-with-the-V5-Vision-Sensor)
 Skoðið þetta áður í Umhverfi okkar V5:
 1. File-Open Turtorials-**Configuring A Vision Sensor**
 1. File-Open Turtorials-**Tuning the vision sensor**
 
+---
 **Verkefni 3a 20 stig**
 
 Búið til verkefni sem byggir á þessu: ***File-Open examples- Detecting Objects(Vision)*** í Vex pro.
@@ -17,11 +19,13 @@ Vægi þátta:
 Sækið Grænan, bláan og rauðan tening úr keppnis kitti sem kennari lætur ykkur fá. 
 vélmennið á að prenta á skjá á íslensku það sem það skynjar t.d "**Þetta er blár hlutur**" 
 
+---
 **Verkefni 3b 20 stig**
 
 Búið til project sem birtir videofeed frá vélmenni í símann ykkar :-) . Skoðið [þetta](https://kb.vex.com/hc/en-us/articles/360055918272--Connecting-the-V5-Vision-Sensor-to-a-Mobile-Device) 
 Sýnið kennara þegar þið eruð búin.
 
+---
 **Verkefni 3c 30 stig**
 
 Vægi þátta:
