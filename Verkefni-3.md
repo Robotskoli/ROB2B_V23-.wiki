@@ -1,44 +1,9 @@
 **Verkefni 3 20%**
 
 ---
-Vision sensor er eins og nafnið bendir til skynjar hluti þ.e hæð og breidd þeirra og fjarlægð þeirra er hægt að skynja einnig ef config skrá er rétt notuð. Vision sensor skynjar einnig mismunandi liti sem við nýtum okkur í verkefnum. Visionsensor getur einnig talið fjölda hluta sem hann skynjar hverju sinni.
-Kynnið ykkur vision sensor [Sjá hér:](https://kb.vex.com/hc/en-us/articles/360035951911-Using-the-Vision-Utility-with-the-V5-Vision-Sensor)
-Skoðið þetta áður í Umhverfi okkar V5:
-1. File-Open Turtorials-**Configuring A Vision Sensor**
-1. File-Open Turtorials-**Tuning the vision sensor**
+Sjálvirkni, búið til task sem sem keyrir sjálvirkt (autonomous) 
+1. Finna rauðan, gulan eða bláan kubb og setja hann í lægsta turn (kampavínsglas) 20 stig
+2. Finna grænan kubb og setja hann í mark 40 stig
+3. Gera sigur hreyfingu eftir þessu að ofan t.d að veifa eða sigur hring :-) 40 stig
 
 ---
-**Verkefni 3a 20 stig**
-
-Búið til verkefni sem byggir á þessu: ***File-Open examples- Detecting Objects(Vision)*** í Vex pro.
-
-Vægi þátta:
-1. Kóði 10 stig
-1. Virkni (myndband) 10 stig
-
-Sækið Grænan, bláan og rauðan tening úr keppnis kitti sem kennari lætur ykkur fá. 
-vélmennið á að prenta á skjá á íslensku það sem það skynjar t.d "**Þetta er blár hlutur**" 
-
----
-**Verkefni 3b 20 stig**
-
-Búið til project sem birtir videofeed frá vélmenni í símann ykkar :-) . Skoðið [þetta](https://kb.vex.com/hc/en-us/articles/360055918272--Connecting-the-V5-Vision-Sensor-to-a-Mobile-Device) 
-Sýnið kennara þegar þið eruð búin.
-
----
-**Verkefni 3c 30 stig**
-
-Vægi þátta:
-1. Kóði 20 stig
-1. Virkni (myndband) 10 stig
-
-Búið til nýtt project sem lætur vélmennið elta aðeins bláan,rauðan,gulan eða grænan tening en stoppar þegar vélmennið er innan 20 cm frá tening, hint ath skoðið hvað W(with) og H(Hight) er í config vision þegar teningur er 20 cm frá.
-
-**Verkefni 3d 30 stig**
-
-Vægi þátta:
-1. Kóði 20 stig
-1. Virkni (myndband) 10 stig
-
-Búið til projcet sem flokkar teninga eftir lit og setur hvern lit á ákveðin stað þ.e bláan í bláan reit rauðan í rauðan reit o.s.fr
-- Skoðið: File-Open Examples - Using the Arm og Using Claw. 
