@@ -9,9 +9,11 @@ sem og allir skynjarar sem þið ætlið að nota í keppni. Búið til md skrá
 * Device setup-Drivetrain
 * Device Setup-Motors
 * Device Setup-Sensors
-- md skrá fyrir takka 20 stig
-- kóði 40 stig
-- myndband af virkni 40 stig
+
+*Vægi þátta*
+1. md skrá fyrir takka 20 stig
+1. kóði 40 stig
+1. myndband af virkni 40 stig
 
 
 
