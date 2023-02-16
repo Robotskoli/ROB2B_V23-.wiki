@@ -6,4 +6,4 @@
 1. Eiríkur
 
 Undirbúningur
-[16.02.2023](https://www.youtube.com/watch?v=qiLLPMCZdEQ)
+Myndband:[16.02.2023](https://www.youtube.com/watch?v=qiLLPMCZdEQ)
