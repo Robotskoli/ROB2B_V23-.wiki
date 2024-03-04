@@ -1,19 +1,21 @@
 **Verkefni 2 15%**
 
  ---
-Markmið þessa verkefnis er að forrtita vélmennið og láta það virka með fjarstýringu þannig að allir mótorar eru virkir
-sem og allir skynjarar sem þið ætlið að nota í keppni. Búið til md skrá þar sem allir takkar á fjarstýringu eru skráðir og hvað
-þeir gera.
+Markmið þessa verkefnis er að gera lab **macanical advantage** [hér](https://education.vex.com/stemlabs/v5/stem-labs/mechanical-advantage/the-completed-look-of-the-build) þar sem þið lærið á gíra. Hannið og smíðið lyftibúnað með gírum sýnið alla útreikninga á gírhlutföllum sem þarf til að lyfta 1kg þegar því er lokið verður keppni milli nemenda um hver lyftir mest, þið megið nota 1-2 mótora.
+Það sem gera þarf:
 
-* Getting Started
-* Device setup-Drivetrain
-* Device Setup-Motors
-* Device Setup-Sensors
+* Búa til repo fyrir verkefni
+* Mynd af ykkar lyftibúnaði
+* Sýna útreikninga
+* Gera video
 
 *Vægi þátta*
-1. md skrá fyrir takka 20 stig
-1. kóði 40 stig
-1. myndband af virkni 40 stig
+1. repo 10 stig
+1. mynd af lyftubúnaði 5 stig
+1. myndband af virkni 50 stig
+1. Gera lab 20 stig
+1. Hönnun og samsetning 25 stig
+
 
 
 
